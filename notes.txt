@@ -1,0 +1,6 @@
+What normalize does is that , no matter how you type the name of the website , for example "yuki.com" or "Yuki.com" , 
+they should really end up at the same output or the website that you are looking for. 
+
+Now , we are gonna do strip protocol ("https//")
+
+trailing slash check and ripping off 
