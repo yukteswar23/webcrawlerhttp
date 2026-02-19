@@ -1,0 +1,26 @@
+{
+  "name": "webcrawlerhttp",
+  "version": "1.0.0",
+  "description": "A simple Project to familiarize with HTTP",
+  "main": "main.js",
+  "scripts": {
+    "test":"jest" ,
+    "start": "node main.js"
+    
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yukteswar23/webcrawlerhttp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yukteswar23/webcrawlerhttp/issues"
+  },
+  "homepage": "https://github.com/yukteswar23/webcrawlerhttp#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
